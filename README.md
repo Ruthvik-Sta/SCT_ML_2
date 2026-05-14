@@ -162,19 +162,6 @@ npm run build
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard Home
-(Add Screenshot Here)
-
-### Cluster Visualization
-(Add Screenshot Here)
-
-### Customer Insights
-(Add Screenshot Here)
-
----
-
 ## 🌐 Deployment
 
 The project is deployed using Vercel.
